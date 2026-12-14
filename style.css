@@ -1,0 +1,662 @@
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo do site */
+body {
+    background-color: #101010;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* Título principal */
+h1 {
+    font-size: 42px;
+    color: #C8FF00;
+    margin-bottom: 15px;
+}
+
+/* Parágrafo */
+p {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+/* Cabeçalho */
+header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 8%;
+}
+header .logo img {
+    width: 140px;
+    height: auto;
+    display: block;
+}
+
+/* Nome do portfólio */
+header h2 {
+    color: #C8FF00;
+}
+
+/* Menu */
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #C8FF00;
+}
+
+main {
+    max-width: 700px;
+    padding: 20px;
+}
+
+main h2 {
+    color: #C8FF00;
+    margin-bottom: 20px;
+}
+
+main p {
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.botoes a {
+    color: #C8FF00;
+    border: 1px solid #C8FF00;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.botoes a:hover {
+    background-color: #C8FF00;
+    color: #101010;
+}
+
+/* Seção Sobre mim */
+
+#sobre {
+    margin-top: 100px;
+    padding-top: 40px;
+    border-top: 1px solid #1e293b;
+}
+
+#sobre h2 {
+    color: #C8FF00;
+    margin-bottom: 20px;
+}
+
+#sobre p {
+    color: #cbd5e1;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* SEÇÃO PROJETOS */
+
+#projetos {
+    margin-top: 100px;
+    padding-top: 40px;
+    border-top: 1px solid #333333;
+    text-align: center;
+}
+
+#projetos h2 {
+    color: #C8FF00;
+    margin-bottom: 35px;
+}
+
+/* ORGANIZAÇÃO DOS CARDS */
+
+.projetos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* CARDS INDIVIDUAIS */
+
+.projeto-card {
+    background-color: #242424;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.projeto-card:hover {
+    border-color: #C8FF00;
+    transform: translateY(-5px);
+}
+
+/* TÍTULO DOS PROJETOS */
+
+.projeto-card h3 {
+    color: #C8FF00;
+    margin-bottom: 15px;
+}
+
+/* DESCRIÇÃO */
+
+.projeto-card p {
+    color: #CCCCCC;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* SITUAÇÃO DOS PROJETOS */
+
+.projeto-card span {
+    color: #C8FF00;
+    font-size: 13px;
+    font-weight: bold;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    width: 130px;
+    height: auto;
+    display: block;
+}
+/* Efeito dos cards dos projetos */
+.projeto-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.projeto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(200, 255, 0, 0.15);
+    border-color: #C8FF00;
+}
+
+/* ===== NOVO VISUAL: CÉSAR.DEV ===== */
+
+/* Organização geral */
+body {
+    display: block;
+    min-height: 100vh;
+}
+
+/* Cabeçalho */
+header {
+    padding: 20px 8%;
+    z-index: 10;
+}
+
+header .logo img {
+    width: 140px;
+}
+
+nav {
+    gap: 35px;
+}
+
+nav a {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 190px 25px 60px;
+}
+
+/* Apresentação */
+.apresentacao {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-bottom: 90px;
+}
+
+/* Etiqueta acima do título */
+.destaque {
+    display: inline-block;
+    color: #C8FF00;
+    border: 1px solid #C8FF00;
+    border-radius: 30px;
+    padding: 8px 16px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+/* Nome em destaque */
+.apresentacao h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.apresentacao h1 span {
+    color: #C8FF00;
+    text-shadow: 0 0 20px rgba(200, 255, 0, 0.20);
+}
+
+/* Subtítulo */
+.apresentacao h2 {
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* Descrição */
+.apresentacao p {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+/* Botões */
+.botoes a {
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Ajustes para celular */
+@media (max-width: 600px) {
+    header {
+        padding: 15px 5%;
+    }
+
+    header .logo img {
+        width: 100px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 150px 20px 40px;
+    }
+
+    .apresentacao h1 {
+        font-size: 36px;
+    }
+
+    .apresentacao h2 {
+        font-size: 20px;
+    }
+
+    .destaque {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .botoes {
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== ANIMAÇÕES ===== */
+
+/* Entrada suave da apresentação */
+.apresentacao {
+    animation: aparecer 1s ease forwards;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Efeito nos botões */
+.botoes a {
+    transition: 0.3s ease;
+}
+
+.botoes a:hover {
+    box-shadow: 0 0 18px rgba(200, 255, 0, 0.25);
+    transform: translateY(-3px);
+}
+
+/* Efeito nos links do menu */
+nav a {
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -6px;
+    left: 0;
+    background-color: #C8FF00;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* ===== SEÇÃO SOBRE MIM ===== */
+
+#sobre {
+    margin-top: 50px;
+    padding: 55px 40px;
+    background-color: #171717;
+    border: 1px solid #333333;
+    border-radius: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Pequena identificação */
+#sobre::before {
+    content: "QUEM SOU";
+    display: block;
+    color: #C8FF00;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+/* Título */
+#sobre h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* Texto */
+#sobre p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #cccccc;
+    line-height: 1.9;
+}
+
+/* Ajuste para celular */
+@media (max-width: 600px) {
+    #sobre {
+        padding: 35px 20px;
+    }
+
+    #sobre h2 {
+        font-size: 25px;
+    }
+}
+
+/* ===== PROJETOS ===== */
+
+#projetos {
+    margin-top: 90px;
+    padding-top: 50px;
+}
+
+#projetos h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.projetos-container {
+    gap: 25px;
+}
+
+.projeto-card {
+    background: linear-gradient(145deg, #242424, #171717);
+    border: 1px solid #333333;
+    border-radius: 16px;
+    padding: 35px 28px;
+    width: 300px;
+    min-height: 250px;
+    text-align: left;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.projeto-card:hover {
+    transform: translateY(-8px);
+    border-color: #C8FF00;
+    box-shadow: 0 8px 30px rgba(200, 255, 0, 0.10);
+}
+
+.projeto-card h3 {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.projeto-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.projeto-card span {
+    display: inline-block;
+    background-color: rgba(200, 255, 0, 0.08);
+    border: 1px solid rgba(200, 255, 0, 0.3);
+    border-radius: 20px;
+    padding: 7px 12px;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .projeto-card {
+        width: 100%;
+    }
+}
+
+/* ===== HABILIDADES ===== */
+
+#habilidades {
+    margin-top: 90px;
+    padding-top: 50px;
+    border-top: 1px solid #333333;
+}
+
+#habilidades h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.habilidades-descricao {
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.habilidades-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.habilidade-card {
+    background-color: #242424;
+    border: 1px solid #333333;
+    border-radius: 12px;
+    padding: 25px;
+    width: 200px;
+    transition: 0.3s ease;
+}
+
+.habilidade-card:hover {
+    transform: translateY(-5px);
+    border-color: #C8FF00;
+    box-shadow: 0 0 18px rgba(200, 255, 0, 0.10);
+}
+
+.habilidade-card h3 {
+    color: #C8FF00;
+    margin-bottom: 12px;
+}
+
+.habilidade-card span {
+    color: #cccccc;
+    font-size: 13px;
+}
+
+/* ===== CONTATO ===== */
+
+#contato {
+    margin-top: 90px;
+    padding: 55px 20px;
+    border-top: 1px solid #333333;
+}
+
+#contato h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#contato p {
+    margin-bottom: 30px;
+}
+
+.contato-botoes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contato-botoes a {
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.contato-email {
+    background-color: #C8FF00;
+    color: #101010;
+    border: 1px solid #C8FF00;
+}
+
+.contato-whatsapp {
+    color: #C8FF00;
+    border: 1px solid #C8FF00;
+}
+
+.contato-botoes a:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(200, 255, 0, 0.2);
+}
+
+/* ===== RODAPÉ ===== */
+
+footer {
+    width: 100%;
+    padding: 30px 20px;
+    margin-top: 50px;
+    background-color: #171717;
+    border-top: 1px solid #333333;
+    text-align: center;
+}
+
+footer p {
+    font-size: 13px;
+    color: #888888;
+    margin-bottom: 8px;
+}
+
+footer p:first-child {
+    color: #C8FF00;
+    font-weight: bold;
+}
+.projeto-card h3 {
+    text-align: center;
+}
+.projeto-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.projeto-links a {
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.projeto-links a:first-child {
+    background-color: #C8FF00;
+    color: #101010;
+    border: 1px solid #C8FF00;
+}
+
+.projeto-links a:last-child {
+    background-color: transparent;
+    color: #C8FF00;
+    border: 1px solid #C8FF00;
+}
+
+.projeto-links a:hover {
+    background-color: #FFFFFF;
+    color: #101010;
+    border-color: #FFFFFF;
+    transform: translateY(-3px);
+}
